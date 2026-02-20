@@ -1,0 +1,127 @@
+---
+title: Getting Started
+description: Step-by-step guide to set up your account and create your first documentation project.
+---
+
+<Callout kind="info" title="Prerequisites">
+Before starting, ensure you have:
+- A valid email address for registration
+- Browser access (Chrome, Firefox, or Safari recommended)
+- Optional: GitHub account for advanced imports
+</Callout>
+
+## Create Your Account
+
+Follow these steps to register and set up your first documentation space.
+
+<Steps>
+  <Step title="Register Account" icon="user-plus">
+    Visit `https://dashboard.example.com/register` and enter your details.
+
+    ```
+    Email: your-email@example.com
+    Password: strong-password-here
+    ```
+
+    Click **Create Account** to receive a verification email.
+  </Step>
+
+  <Step title="Verify Email" icon="mail">
+    Check your inbox and click the verification link. This enables full access to documentation features.
+  </Step>
+
+  <Step title="Create Doc Space" icon="folder-plus">
+    From the dashboard, select **New Doc Space**.
+
+    Provide:
+    - Name: `My First Project`
+    - Description: `Initial documentation for my project`
+
+    Click **Create** to generate your space.
+  </Step>
+</Steps>
+
+## Upload Initial Content
+
+Add your first documents using these methods.
+
+<Tabs>
+  <Tab title="Markdown Upload" icon="file-text">
+    Drag and drop `.mdx` or `.md` files into your doc space.
+
+    Example file structure:
+    ````markdown
+    # My Page
+
+    Welcome to the content.
+    ````
+
+    Files appear instantly in the sidebar.
+  </Tab>
+
+  <Tab title="Direct Editor" icon="edit-3">
+    Click **New Page** in your space.
+
+    Use the built-in MDX editor to write:
+
+    ````mdx
+    ## Overview
+
+    This is your first page.
+
+    <Callout kind="tip">Add components here.</Callout>
+    ````
+
+    Save to publish.
+  </Tab>
+
+  <Tab title="GitHub Import" icon="github">
+    Connect your repo via **Import > GitHub**.
+
+    ```
+    Repo URL: https://github.com/yourusername/your-repo
+    Branch: main
+    ```
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+Pro tip: Use MDX syntax for rich components like `<Steps>` and `<Tabs>` to enhance your docs.
+</Callout>
+
+## Basic Navigation
+
+Master the interface quickly:
+
+| Section | Purpose | Shortcut |
+|---------|---------|----------|
+| Sidebar | Browse pages and spaces | `Cmd/Ctrl + B` |
+| Editor | Write and preview MDX | `E` |
+| Preview | Live rendering | `P` |
+| Settings | Configure space | `S` |
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Customize Pages" icon="edit" href="/introduction">
+    Learn advanced MDX components and layouts.
+  </Card>
+
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your doc spaces with API keys.
+  </Card>
+
+  <Card title="Advanced Features" icon="settings">
+    Explore integrations and webhooks.
+  </Card>
+
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with latest releases.
+  </Card>
+</Columns>
+
+<Expandable title="Troubleshooting Common Issues" default-open="false">
+- **Upload fails?** Check file size `<10MB` and format.
+- **Navigation slow?** Clear browser cache.
+- **Need help?** Visit the [help center](/introduction#support).
+</Expandable>

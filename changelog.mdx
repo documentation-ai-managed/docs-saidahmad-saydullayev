@@ -1,0 +1,112 @@
+---
+title: Changelog
+description: Track the latest updates, new features, and improvements to the documentation platform.
+---
+
+## Overview
+
+Stay informed about the latest changes in Saidahmad Saydullayev's documentation platform. You can follow version releases, discover new features, review bug fixes, and learn about upcoming enhancements. This changelog lists updates in reverse chronological order, helping you track improvements that enhance your documentation experience.
+
+<Callout kind="info">
+  Bookmark this page and check back regularly. Subscribe to notifications for instant updates on major releases.
+</Callout>
+
+## Recent Releases
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added support for custom brand colors, including `#3B82F6` as the default blue theme
+- Introduced real-time collaboration editing for documentation pages
+- Enabled MDX component previews directly in the editor
+
+## Improvements
+
+- Enhanced search functionality with fuzzy matching and syntax highlighting
+- Optimized page load times by `>30%` through better asset bundling
+- Improved mobile responsiveness for all documentation views
+
+## Bug Fixes
+
+- Fixed parsing errors in nested code blocks within JSX components
+- Resolved issues with frontmatter validation on save
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["bugfix", "feature"]}>
+
+## New Features
+
+- Integrated Lucide icon library with `>500` icons for richer UI components
+- Added changelog-specific `Update` components for structured release notes
+- Implemented auto-escaping for special characters like `{` and `<` in prose
+
+## Bug Fixes
+
+- Corrected Mermaid diagram rendering (now uses code blocks exclusively)
+- Fixed heading hierarchy enforcement (no more H1 in body content)
+- Patched JSX attribute parsing for double quotes and proper casing
+
+## Improvements
+
+- Streamlined component documentation with syntax checklists
+- Added validation for 5-8 diverse components per page guideline
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## New Features
+
+- Launched core MDX documentation generator with YAML frontmatter support
+- Introduced essential components: `Callout`, `Card`, `Steps`, `Tabs`, and more
+- Built-in parsing rules for zero-error MDX output
+
+## Breaking Changes
+
+- Removed legacy H1 heading support; all pages now start with H2
+- Standardized on double quotes for all JSX string attributes
+
+## Initial Setup
+
+- Full component library with visual and instructional types
+- Generic starter kit template ready for customization
+
+</Update>
+
+## Stay Updated
+
+Follow these steps to ensure you never miss an update.
+
+<Steps>
+  <Step title="Subscribe to Notifications" icon="bell">
+    Enable browser notifications or RSS feed for this changelog page.
+  </Step>
+  <Step title="Check GitHub Releases" icon="github">
+    Visit the [GitHub repository](https://github.com/example/docs-platform) for detailed release notes and binaries.
+  </Step>
+  <Step title="Join the Community" icon="users">
+    Participate in discussions on the community forum at `https://community.example.com`.
+  </Step>
+</Steps>
+
+## Upcoming Roadmap
+
+Explore planned features coming soon.
+
+<Columns cols={3}>
+  <Card title="AI-Powered Editing" icon="zap" href="#">
+    Automated content suggestions and error detection.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart-3" href="#">
+    Track page views, engagement, and popular sections.
+  </Card>
+  <Card title="Multi-Language Support" icon="globe" href="#">
+    Translate documentation into multiple languages seamlessly.
+  </Card>
+</Columns>
+
+<Callout kind="tip" title="Contribute">
+  Found a bug or have a feature request? Open an issue on GitHub to help shape the future of this platform.
+</Callout>
